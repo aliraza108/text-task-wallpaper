@@ -1,0 +1,6 @@
+Create n8n flow
+road map for saas ASAP Learn
+facebook & reddit clients find clients find
+agent to scrap busineses emails and store in sheet use google map and requests 
+email agent to send emails from google sheet
+upload auth file on github and wallpaper with git 
